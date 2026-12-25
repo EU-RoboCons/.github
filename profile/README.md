@@ -20,6 +20,6 @@ Log in to GitHub and choose **View as: Member** on this page. If you cannot see 
 
 ---
 
-<img src="https://raw.githubusercontent.com/EU-RoboCons/.github/main/profile/eu-funding.png" alt="Funded by the European Union" height="60">
+<img src="https://raw.githubusercontent.com/EU-RoboCons/.github/main/profile/eu-funding.jpg" alt="Funded by the European Union" height="60">
 
 Funded by the European Union under Horizon Europe grant agreement No 101235566. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Climate, Infrastructure and Environment Executive Agency (CINEA). Neither the European Union nor the granting authority can be held responsible for them.
